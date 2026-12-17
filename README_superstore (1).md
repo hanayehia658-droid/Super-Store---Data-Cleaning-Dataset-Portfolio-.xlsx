@@ -2,7 +2,6 @@
 
 An Excel analysis of Super Store order data. The project covers data cleaning, pivot tables, an interactive dashboard and a short list of findings on profit, discounts and shipping.
 
-![Dashboard](images/dashboard.png)
 
 ## Dataset
 - Raw data: 15,000 rows and 25 columns
